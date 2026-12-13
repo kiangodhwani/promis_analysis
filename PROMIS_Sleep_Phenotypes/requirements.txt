@@ -1,0 +1,9 @@
+# Original package versions were not supplied; Python 3.12.3 was reported.
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+patsy
+matplotlib
+openpyxl
